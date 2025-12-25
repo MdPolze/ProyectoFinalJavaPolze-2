@@ -1,0 +1,10 @@
+# Ignorar archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Ignorar carpetas de IDEs
+.vscode/
+.idea/
+
+# Ignorar node_modules si se llega a usar
+node_modules/

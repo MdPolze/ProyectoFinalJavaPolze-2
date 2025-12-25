@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "hora": "18:00",
+    "cancha": 1,
+    "disponible": true,
+    "reserva": null
+  },
+  {
+    "id": 2,
+    "hora": "19:00",
+    "cancha": 1,
+    "disponible": true,
+    "reserva": null
+  },
+  {
+    "id": 3,
+    "hora": "20:00",
+    "cancha": 1,
+    "disponible": true,
+    "reserva": null
+  },
+  {
+    "id": 4,
+    "hora": "21:00",
+    "cancha": 1,
+    "disponible": true,
+    "reserva": null
+  },
+  {
+    "id": 5,
+    "hora": "22:00",
+    "cancha": 1,
+    "disponible": true,
+    "reserva": null
+  },
+  {
+    "id": 6,
+    "hora": "18:00",
+    "cancha": 2,
+    "disponible": true,
+    "reserva": null
+  },
+  {
+    "id": 7,
+    "hora": "19:00",
+    "cancha": 2,
+    "disponible": true,
+    "reserva": null
+  },
+  {
+    "id": 8,
+    "hora": "20:00",
+    "cancha": 2,
+    "disponible": true,
+    "reserva": null
+  },
+  {
+    "id": 9,
+    "hora": "21:00",
+    "cancha": 2,
+    "disponible": true,
+    "reserva": null
+  },
+  {
+    "id": 10,
+    "hora": "22:00",
+    "cancha": 2,
+    "disponible": true,
+    "reserva": null
+  }
+]

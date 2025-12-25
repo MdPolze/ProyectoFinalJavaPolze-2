@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Reservas - Canchas de Fútbol</title>
+    <link rel="stylesheet" href="./css/estilos.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎯 Sistema de Reservas</h1>
+            <p>Turnera de Canchas de Fútbol</p>
+        </header>
+
+        <main>
+            <section class="seccion-formulario">
+                <h2>Reservar Turno</h2>
+                <form id="formularioReserva">
+                    <div class="form-group">
+                        <label for="nombreCompleto">Nombre Completo:</label>
+                        <input 
+                            type="text" 
+                            id="nombreCompleto" 
+                            placeholder="Ej: Juan Pérez"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telefono">Teléfono:</label>
+                        <input 
+                            type="tel" 
+                            id="telefono" 
+                            placeholder="10 dígitos (Ej: 1134567890)"
+                            maxlength="10"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            placeholder="ejemplo@mail.com"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="canchaSeleccionada">Cancha:</label>
+                        <select id="canchaSeleccionada" required>
+                            <option value="">Seleccioná una cancha</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="horarioSeleccionado">Horario:</label>
+                        <select id="horarioSeleccionado" required>
+                            <option value="">Primero seleccioná una cancha</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Confirmar Reserva</button>
+                </form>
+            </section>
+
+            <section class="seccion-acciones">
+                <button id="btnVaciarAgenda" class="btn-danger">
+                    Vaciar Agenda Completa
+                </button>
+            </section>
+
+            <section class="seccion-horarios">
+                <h2>Estado de las Canchas</h2>
+                <div id="contenedorHorarios"></div>
+            </section>
+        </main>
+    </div>
+
+    <!-- SweetAlert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    
+    <!-- Scripts propios -->
+    <script defer src="./js/utils.js"></script>
+    <script defer src="./js/main.js"></script>
+</body>
+</html>
